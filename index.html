@@ -1,11 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Biodata Elis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 350px;
+            text-align: center;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #e0e0e0;
+        }
+        h2 {
+            margin: 10px 0 5px;
+            color: #333;
+        }
+        p {
+            color: #777;
+            margin: 5px 0;
+        }
+        table {
+            width: 100%;
+            margin-top: 15px;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        table td {
+            padding: 8px;
+            border-bottom: 1px solid #eee;
+        }
+        .label {
+            font-weight: bold;
+            color: #555;
+            width: 40%;
+        }
+    </style>
 </head>
 <body>
-    
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=200&h=200" alt="Foto Profil" class="profile-img">
+        
+        <h2>Elis</h2>
+        <p>Student / Web Enthusiast</p>
+
+        <table>
+            <tr>
+                <td class="label">Asal</td>
+                <td>Jawa Timur</td>
+            </tr>
+            <tr>
+                <td class="label">Kelamin</td>
+                <td>Perempuan</td>
+            </tr>
+            <tr>
+                <td class="label">Hobi</td>
+                <td>Membaca & Coding</td>
+            </tr>
+            <tr>
+                <td class="label">Pendidikan</td>
+                <td>Sarjana Informatika</td>
+            </tr>
+            <tr>
+                <td class="label">Status</td>
+                <td>Aktif</td>
+            </tr>
+        </table>
+    </div>
+
 </body>
 </html>
